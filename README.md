@@ -1,4 +1,4 @@
-# Highly Available AWS Infrastructure (Terraform)
+﻿# Highly Available AWS Infrastructure (Terraform)
 
 A self-healing web tier built on AWS: a Multi-AZ VPC, an Application Load
 Balancer, and an Auto Scaling Group that reacts to real traffic instead of a
